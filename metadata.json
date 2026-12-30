@@ -1,0 +1,6 @@
+{
+  "name": "Founders Universe",
+  "description": "A cinematic digital identity and business showcase platform celebrating four founders, their journeys, and their ventures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
